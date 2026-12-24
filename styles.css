@@ -224,7 +224,8 @@ button { font: inherit; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid rgba(255,255,255,.12); padding-block: clamp(18px, 1.6vw, 32px); font-size: clamp(11px, .75vw, 15px); opacity: .6; }
 
 /* Mobile bar */
-.mobile-wa { display: none; position: fixed; z-index: 45; left: 14px; right: 14px; bottom: 14px; justify-content: center; gap: 10px; background: #25d366; color: #06210f; font-weight: 700; border-radius: 3px; padding: 15px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.mobile-wa { display: none; position: fixed; z-index: 45; right: 16px; bottom: 16px; align-items: center; justify-content: center; gap: 8px; background: #25d366; color: #06210f; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 10px 16px; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+.mobile-wa .wa-dot { width: 7px; height: 7px; background: #06210f; }
 
 /* Lightbox */
 .lightbox { border: 0; padding: 0; background: rgba(10,10,10,.97); color: #fff; width: min(1200px, 94vw); max-height: 92vh; border-radius: 2px; }
@@ -278,8 +279,8 @@ button { font: inherit; }
   .gallery-grid { columns: 2; }
   .contact-photo { max-width: 520px; }
   .mobile-wa { display: flex; }
-  body { padding-bottom: 76px; }
-  .site-footer { padding-bottom: 96px; }
+  body { padding-bottom: 64px; }
+  .site-footer { padding-bottom: 84px; }
   .footer-bottom { flex-direction: column; gap: 6px; }
 }
 
